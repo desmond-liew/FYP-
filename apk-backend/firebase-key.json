@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "unimaslostandfound",
+  "private_key_id": "5e128d5a51899817fbc969ffc02c4274de0a2343",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDgUc5Ww1Mle3Rs\n/mGtImAMFFhd17WNfH781/hmOe+xBUmzREDECR6cY2JVG3tVli1HWLpkcEg0uoeL\n2/F533KvG6uFTLGHCiSvgmnnJCGptoL5GwLEs7KXVFDS65tQU/Jg5twtiq8kQ3KI\nyW6d6T9ZzQaLtNRcHyyvj8HSLvywIuhXN0jN+VMYdMGTpOimAmHRredSjiqYUkYG\ngbZjU16QPZHUG50FRqfGQAQ0hIBcwNeVNpLEBtLI6eWf6kOGQiR1Y8L7AO3IewuM\n16frx7IavSZ8csEp/dGW9gUKNERL8N09SuChLO4jCxWINa8V+VJCvWZu+t2LgkHE\n0IE5GBBDAgMBAAECggEAYsBAuPtl+CNAHtdhwqlWZRrzx+Q1XaMH+GFPThmFRoXQ\nayXJ6UMmgaxS1qqxgf0J09XgwGSZtPTExTI/POq8fxAMUzNvF8bEXato2cOTOjZJ\ntEZK0rNVFL+ekSv9hMBf/H7FQRtDfRBgNI2Qr93F8M+MaSZjMmba8jK0HcZnoVX5\nqd1p6mXwCiJ55YYVx90+0aONXynNIa+Ps+77qGM13IV+A/xjDdx4snDS7xk69q6S\nVlQgDXBg9dVhlkmJ+sx/MU2FlfxOUVw2pZQNEbrWvOS0L+hX4qi/GRDnUPnD7l7e\n7H0/C0CT2rIZpclV3lMaVBC2KUzxtD7uO+/xTPPpeQKBgQD1ugLmkIpLbUIG65qj\nQp8S4mkPs7YedsG8HORKanJEOjZd+YZQXfVa23XhkzPBpp3589OrjSlJYrfOOmyy\nK+lNg6hpYWRM5BXZNvj+4b55jQ++nzN1YqumhoDU3OZl0sIq3Pc6seaN/8xDr9so\n/NYWnO27u9ONVcdhD/hIox1pDQKBgQDpsq1RdmRVehtvz6i1MNHIPaj+Y9FqoEj/\n7ibjfZZzXO2m4+xPNzoZ3JZ/umqJ6rbBOm+GvXn8KbjRZh6PcTM572jbaPzfhaJJ\n0xc4l2U5BGfJO6l5ac9RUXZvmDmoIgFVoXIK/udnrW2B30ihMyv55V6ROY38G7VN\nF+vB9hdqjwKBgQDiPaU2C5aI48uK+5mg/1He3T7GCjx/x++P9znpmiAi2UX9OCSG\nEjw4rx7V1eYtQe7pl6knpgyBWLbK1dgGI4/monWIsPbcJJRJLegLJGVvHIWGiKWk\nSnioFebAFbK7xVSoilHGZM1VqFK1b1BlaITkxQ/NbZ3V30h3AXEjz6rgcQKBgQCr\nqX/+csTItOUqgJMgZTfzqrdUBeZyOELnG/yc5kd5fi1jhdCzb5HSJWK3eCuCG1Mb\nJN1/T/cm706/IhAYtcI3MFEJuljlp7fKGrDX9P15oG7MNnMKqFqNFRW2a08O3cu1\nJt4qjYtVcOMbnvQu1PPcoEuSyYAuS/wlIQkgdLBGqQKBgQCjHs2TwweunqPH9sBB\noKOQDKX3/zo9F0knIFxgfzCpHRPKsWwUKEv/602RLSwy1jPckbjyWlxAsBcce4ic\nZ+GJ/757bdjRE9yWFRuv0VxD1mLmx+7YoTRXZOEG4xfXjVVTPsO0/Y4hGqSd43sf\npKQMWYOkcxfENZyB78uRbmppQA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@unimaslostandfound.iam.gserviceaccount.com",
+  "client_id": "101352532784923188872",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40unimaslostandfound.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
